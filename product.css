@@ -1,5 +1,5 @@
-@font-face{font-family:Wenkai;src:url(assets/fonts/wenkai.woff2);font-display:swap}
-@font-face{font-family:HuixuHeavy;src:url(assets/fonts/wenkai.woff2);font-weight:900;font-display:block}
+@font-face{font-family:Wenkai;src:url(assets/fonts/demo.woff2);font-display:swap}
+@font-face{font-family:HuixuHeavy;src:url(assets/fonts/demo.woff2);font-weight:900;font-display:block}
 *{box-sizing:border-box}
 body{margin:0;background:var(--ui-surface);font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
 a,button{color:inherit;text-decoration:none}
@@ -31,6 +31,9 @@ p{color:var(--ui-secondary);margin:0;line-height:1.9}
 .playing #play i{clip-path:polygon(5% 0,35% 0,35% 100%,65% 100%,65% 0,95% 0,95% 100%,5% 100%)}
 .player{background:white;box-shadow:0 20px 54px #22253011,0 3px 8px #22253006;border:1px solid var(--ui-line);border-radius:16px;overflow:hidden}
 .paper{position:relative;overflow:hidden}
+#poster{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#play[aria-busy=true] i{clip-path:none;width:16px;height:16px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;background:none;animation:loading 1s linear infinite}
+@keyframes loading{to{transform:rotate(1turn)}}
 #scene{display:block;width:100%;aspect-ratio:16/9}
 #useTemplate{height:34px;padding:0 13px;gap:8px;border-radius:7px;white-space:nowrap;font-size:13px}
 .controls{padding:0 16px;height:54px;gap:12px;color:var(--ui-accent);border-top:1px solid #eee}
