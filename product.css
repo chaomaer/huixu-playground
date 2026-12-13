@@ -51,8 +51,8 @@ h3{margin:22px 0 8px;font-size:21px}
 article p,details p{font-size:15px}
 .sample{height:144px;justify-content:center;gap:18px;border-radius:8px;background:radial-gradient(#dfe2eb .9px,transparent 1px) center/14px 14px,#f7f8fa}
 .insert img{width:72px;height:82px;object-fit:contain;transform:rotate(12deg)}
-.insert b{font:38px Wenkai,serif;border:1px dashed;padding:4px 10px}
-.order span{background:white;border:1px solid var(--ui-line-strong);padding:7px 15px;border-radius:6px;font:28px Wenkai,serif;position:relative}
+.insert b{font:38px "Kaiti SC",KaiTi,serif;border:1px dashed;padding:4px 10px}
+.order span{background:white;border:1px solid var(--ui-line-strong);padding:7px 15px;border-radius:6px;font:28px "Kaiti SC",KaiTi,serif;position:relative}
 .order span+span:before{content:"";position:absolute;width:18px;right:100%;top:50%;border-top:1px dashed}
 .order span:nth-child(2){background:var(--ui-selected);border-color:currentColor;transform:translateY(-4px)}
 #faq{display:grid;grid-template-columns:35% 65%}
