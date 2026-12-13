@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>绘叙 · 白板动画创作工具</title>
+<meta name="description" content="在绘叙的白板上添加图文，安排手绘顺序和运镜，在浏览器里预览你的动画。">
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="product.css">
+<script defer src="home-f7df2e954c67.js"></script>
+
+
+
+
+
+
+
+</head>
+<body id="top">
+<header><div class="wrap bar">
+  <a class="brand" href="#top"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="currentColor"/><path d="M8 25 11 12 23 8 26 11 22 23Z M8 25 16 17 M19 9 25 15" stroke="white" stroke-width="1.6" fill="none" stroke-linejoin="round"/><circle cx="16.5" cy="16.5" r="2" fill="white"/></svg>绘叙</a>
+  <nav><a href="#demo">动画演示</a><a href="#features">创作功能</a><a href="#faq">常见问题</a></nav>
+  <a class="btn small" href="editor/">开始创作 <span>↗</span></a>
+</div></header>
+<main>
+<section id="demo" class="wrap hero">
+ <div class="intro">
+  <div class="eyebrow">白板动画创作工具</div>
+  <h1>把想法，<br><em>画成故事。</em></h1>
+  <p>在白板上写下文字，放入插画，安排镜头。<br>让每一笔都跟着你的节奏展开。</p>
+  <div class="actions"><a class="btn" href="editor/">开始创作 <span>→</span></a></div>
+ </div>
+ <div class="showcase">
+ <div class="player">
+  <div class="paper">
+   <canvas id="scene" width="1280" height="720" role="img" aria-label="太空来信 · 白板动画"></canvas>
+  </div>
+  <div class="controls">
+   <button id="play" aria-label="播放演示"><i></i></button>
+   <input type="range" id="seek" min="0" max="28" step="0.01" value="0" aria-label="演示进度（秒）">
+   <output>00:00 / 00:28</output>
+   <button id="restart" aria-label="重新播放" title="重新播放"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg></button>
+   <a id="useTemplate" class="btn small" href="./?template=letter">使用模板<svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+  </div>
+ </div>
+ <div role="group" aria-label="选择动画演示" class="stories">
+ </div>
+ </div>
+</section>
+<section id="features"><div class="wrap">
+ <h2>从一张白板开始</h2>
+ <div class="cards">
+ <article><div class="sample insert" aria-hidden="true"><b>灵感</b><img src="assets/original/spark.png" alt=""></div>
+ <h3>图文排版</h3><p>从内置图库挑选插画，搭配手写风格的文字。拖动、缩放或旋转，摆好每个元素。</p></article>
+ <article><div class="sample order" aria-hidden="true"><span>1</span><span>2</span><span>3</span></div>
+ <h3>手绘动画</h3><p>图文默认以手绘方式出现。拖动底部卡片调整先后顺序，为每一笔留出合适的时间。</p></article>
+ <article><div class="sample camera" aria-hidden="true"><svg viewBox="0 0 200 100" width="210" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M15 80 55 32 82 61 122 15 187 80Z" fill="#e9ecf4"/><path d="m105 35 13 4 6-9 10 8 7-4M82 61 67 80"/><path d="M82 22V5H99M148 5H165V22M82 48V65H99M148 65H165V48" stroke-width="3"/></svg></div>
+ <h3>自由运镜</h3><p>从全景推到细节，保存不同取景。设置运镜时长，让观众的视线跟着故事走。</p></article>
+ </div>
+</div></section>
+<section id="faq" class="wrap">
+ <h2>常见问题</h2>
+ <div>
+ <details><summary>需要安装软件吗？</summary><p>无需安装。用电脑浏览器打开绘叙，点击「开始创作」就能进入画布。</p></details>
+ <details><summary>关闭页面后，画布还在吗？</summary><p>画布会在当前浏览器自动保存。再次点击「开始创作」会恢复上次编辑的画布。通过「文件」保存 .hx 作品后，换台电脑也能打开。清除网站数据会删除浏览器草稿。</p></details>
+ <details><summary>可以添加声音或导出视频吗？</summary><p>在画板的「文件」中选择「导出视频」，即可在本地生成无声视频。支持 1080p 和 720p，文件格式取决于浏览器。</p></details>
+ </div>
+</section>
+</main>
+<footer><div class="wrap bar"><strong>绘叙</strong><a href="#top">回到顶部 ↑</a></div></footer>
+<p id="launchError" role="alert" hidden></p>
+</body>
+</html>
